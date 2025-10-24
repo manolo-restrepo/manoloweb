@@ -1,0 +1,40 @@
+<p>&nbsp;</p>
+<!-- AWP_In_Variable Name='"WebEO"."start"' -->
+<p>&nbsp;</p>
+<!-- AWP_In_Variable Name='"WebEO"."stop"' -->
+<p>&nbsp;</p>
+<!-- AWP_In_Variable Name='"WebEO"."Emergency"' -->
+<p>&nbsp;</p>
+<!-- AWP_In_Variable Name='"WebEO"."Turn_On_Resistor"' -->
+<p>&nbsp;</p>
+<!-- AWP_In_Variable Name='"WebEO"."Temperature_AI"' -->
+<p>&nbsp;</p>
+<!-- AWP_In_Variable Name='"WebEO"."SP_Temp"' -->
+<p>&nbsp;</p>
+<!-- AWP_In_Variable Name='"WebEO"."Mode"' -->
+<p>&nbsp;</p>
+<h1><strong>Esteban&acute;s PLC Temperature Control</strong></h1>
+<div class="container"><img src="galleta.png" alt="Imagen de control" width="550" height="250" /> <!-- Cambiar modo de control -->
+<div class="form-section">
+<h3>Modo de Control</h3>
+<form action="/awp/pagina.html" method="post"><button class="btn" name="&quot;WebEO&quot;.&quot;Mode&quot;" type="submit" value="1">Autom&aacute;tico</button> <button class="btn" name="&quot;WebEO&quot;.&quot;Mode&quot;" type="submit" value="0">Manual</button></form></div>
+<!-- Cambiar setpoint de temperatura -->
+<div class="form-section">
+<h3>Setpoint de Temperatura (solo en modo autom&aacute;tico)</h3>
+<form action="/awp/pagina.html" method="post"><label for="SP_Temp">Temperatura deseada (&deg;C): </label> <input id="SP_Temp" name="&quot;WebEO&quot;.&quot;SP_Temp&quot;" step="0.1" type="number" /> <input class="btn" type="submit" value="Actualizar SP" /></form></div>
+<!-- Control Start / Stop -->
+<div class="form-section">
+<h3>Control General</h3>
+<form action="/awp/pagina.html" method="post"><button class="btn" name="&quot;WebEO&quot;.&quot;start&quot;" type="submit" value="1">Iniciar Control</button> <button class="btn" name="&quot;WebEO&quot;.&quot;stop&quot;" type="submit" value="1">Detener Control</button></form></div>
+<!-- Lectura de variables -->
+<div class="status">
+<h3>Estado Actual del Sistema</h3>
+<p><strong>Temperatura Actual:</strong> := "WebEO"."Temperature_AI" := &deg;C</p>
+<p><strong>Setpoint Actual:</strong> := "WebEO"."SP_Temp" := &deg;C</p>
+<p><strong>Modo:</strong> := "WebEO"."Mode" := (0 = Manual, 1 = Autom&aacute;tico)</p>
+<p><strong>Control Activo:</strong> := "WebEO"."start" := (1 = ON, 0 = OFF)</p>
+<p><strong>Resistencia Calefactora:</strong> := "WebEO"."Turn_On_Resistor" := (1 = Encendida, 0 = Apagada)</p>
+<p><strong>Bot&oacute;n de Emergencia:</strong> <span class="danger">:= "WebEO"."Emergency" :=</span> (1 = Activado, 0 = Normal)</p>
+
+</div>
+</div>
